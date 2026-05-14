@@ -1,0 +1,61 @@
+<!-- HTML and CSS Fundamentals
+HTML Fundamentals
+
+HTML (HyperText Markup Language) is the standard language used to create the structure of web pages. It helps organize content such as headings, paragraphs, images, links, tables, and forms on a webpage.
+
+Features of HTML
+Creates webpage structure
+Easy to learn and use
+Uses tags and elements
+Supports multimedia like images, audio, and video
+Works together with CSS and JavaScript
+Common HTML Elements
+Heading tags
+Paragraphs
+Links
+Images
+Lists
+Tables
+Forms
+Semantic HTML
+
+Semantic HTML tags describe the meaning of content clearly. Examples include header, nav, section, article, and footer. These tags improve readability, accessibility, and SEO.
+
+CSS Fundamentals
+
+CSS (Cascading Style Sheets) is used to style and design HTML pages. It controls colors, layouts, spacing, fonts, and responsiveness of websites.
+
+Features of CSS
+Improves webpage appearance
+Separates design from structure
+Reduces repeated styling code
+Supports responsive web design
+Makes websites attractive and user-friendly
+Types of CSS
+Inline CSS – applied directly inside HTML elements
+Internal CSS – written inside the style tag
+External CSS – written in separate CSS files
+CSS Concepts
+Selectors are used to target HTML elements
+Properties define styling behavior
+Values specify the appearance
+
+Example concepts include:
+
+Colors
+Backgrounds
+Fonts
+Margins and padding
+Borders
+Flexbox
+Grid layout
+Media queries
+Responsive Design
+
+Responsive design helps websites adjust properly on mobile phones, tablets, and desktops. CSS media queries are commonly used to create responsive layouts.
+
+Importance of HTML and CSS
+HTML provides webpage structure
+CSS improves visual appearance
+Together they create modern websites
+Essential technologies for frontend web development -->
