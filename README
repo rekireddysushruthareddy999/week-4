@@ -1,61 +1,28 @@
-<!-- HTML and CSS Fundamentals
-HTML Fundamentals
+# Week 4 HTML Assignments
 
-HTML (HyperText Markup Language) is the standard language used to create the structure of web pages. It helps organize content such as headings, paragraphs, images, links, tables, and forms on a webpage.
+This repository contains basic HTML practice assignments created for Week 4. Each file demonstrates foundational HTML structure, headings, lists, links, images, and simple layout concepts.
 
-Features of HTML
-Creates webpage structure
-Easy to learn and use
-Uses tags and elements
-Supports multimedia like images, audio, and video
-Works together with CSS and JavaScript
-Common HTML Elements
-Heading tags
-Paragraphs
-Links
-Images
-Lists
-Tables
-Forms
-Semantic HTML
+## Included Files
 
-Semantic HTML tags describe the meaning of content clearly. Examples include header, nav, section, article, and footer. These tags improve readability, accessibility, and SEO.
+- `nestedul.html`
+  - Demonstrates nested unordered lists with a parent course list and subtopics.
+- `pochiCat.html`
+  - A simple profile page for "Pochi the cat" with headings, paragraphs, an image, ordered and unordered lists, and a footer.
+- `webPage.html`
+  - A basic webpage layout with text content, a heading, a link placeholder, and a list of fruits.
 
-CSS Fundamentals
+## Usage
 
-CSS (Cascading Style Sheets) is used to style and design HTML pages. It controls colors, layouts, spacing, fonts, and responsiveness of websites.
+1. Open any `.html` file in a web browser.
+2. Review the HTML structure and content.
+3. Modify the text, lists, or styles to experiment with HTML.
 
-Features of CSS
-Improves webpage appearance
-Separates design from structure
-Reduces repeated styling code
-Supports responsive web design
-Makes websites attractive and user-friendly
-Types of CSS
-Inline CSS – applied directly inside HTML elements
-Internal CSS – written inside the style tag
-External CSS – written in separate CSS files
-CSS Concepts
-Selectors are used to target HTML elements
-Properties define styling behavior
-Values specify the appearance
+## Notes
 
-Example concepts include:
+- These files use simple inline and internal HTML structures.
+- `pochiCat.html` includes a small inline style block for image sizing and alignment.
+- The pages are designed for learning and demonstration rather than production use.
 
-Colors
-Backgrounds
-Fonts
-Margins and padding
-Borders
-Flexbox
-Grid layout
-Media queries
-Responsive Design
+## Goal
 
-Responsive design helps websites adjust properly on mobile phones, tablets, and desktops. CSS media queries are commonly used to create responsive layouts.
-
-Importance of HTML and CSS
-HTML provides webpage structure
-CSS improves visual appearance
-Together they create modern websites
-Essential technologies for frontend web development -->
+The goal of these assignments is to practice basic HTML page creation and list nesting while reinforcing the use of headings, paragraphs, links, and simple styling.
